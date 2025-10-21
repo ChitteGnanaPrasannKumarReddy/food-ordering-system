@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>food ordering system</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="logo">
+        <img src="https://cdn-icons-png.flaticon.com/512/3075/3075977.png" alt="logo">
+        <h2>FOOD JUNCTION</h2>
+        <p>Endless Flavors</p>
+      </div>
+
+      <nav class="links">
+        <h3>Quick Links</h3>
+        <ul>
+          <li>Home</li>
+          <li>Your Orders</li>
+          <li>Wallet</li>
+          <li>Profile</li>
+          <li>Logout</li>
+        </ul>
+      </nav>
+
+      <div class="about">
+        <h3>More About Us</h3>
+        <ul>
+          <li>Our Blog</li>
+          <li>Upcoming Dishes</li>
+          <li>Our Story</li>
+          <li>Social Media Links</li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- Main Section -->
+    <main class="main-content">
+      <header class="topbar">
+        <input type="text" placeholder="Search food item..." />
+        <div class="auth-buttons">
+          <button class="btn">Signup</button>
+          <button class="btn">Login</button>
+        </div>
+      </header>
+
+      <section class="banner">
+        <img src="https://divishaenterprise.co.in/wp-content/uploads/2024/09/banners.jpg" alt="Banner">
+      </section>
+
+      <section class="menu-section">
+        <h2>Menu</h2>
+        <div id="menu" class="menu-grid"></div>
+      </section>
+
+      <div class="center-btn">
+        <button id="startOrderBtn" class="start-btn">Start Order</button>
+      </div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

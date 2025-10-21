@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1,
+    "name": "Cheeseburger",
+    "price": 5.99,
+    "imgSrc": "https://b.zmtcdn.com/data/dish_photos/5af/ec801360566077537a34536cd7e675af.png"
+  },
+  {
+    "id": 2,
+    "name": "Pizza",
+    "price": 8.99,
+    "imgSrc": "https://b.zmtcdn.com/data/pictures/chains/3/143/fbc2c4c9e55a3f011c493dda79c399f5.jpg?fit=around%7C200%3A200&crop=200%3A200%3B%2A%2C%2A"
+  },
+  {
+    "id": 3,
+    "name": "Tacos",
+    "price": 3.99,
+    "imgSrc": "https://b.zmtcdn.com/data/dish_photos/923/c778359ba958609482b575f02ebc2923.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Sushi",
+    "price": 11.99,
+    "imgSrc": "https://b.zmtcdn.com/data/dish_photos/3f3/0240f72274c359ea545480dbad4973f3.png?output-format=webp"
+  },
+  {
+    "id": 5,
+    "name": "Pasta",
+    "price": 9.99,
+    "imgSrc": "https://b.zmtcdn.com/data/dish_photos/32d/315b5cd27bce34d9328ebafd6c03c32d.png"
+  },
+  {
+    "id": 6,
+    "name": "Fried Chicken",
+    "price": 7.99,
+    "imgSrc": "https://b.zmtcdn.com/data/dish_photos/cf6/bd73bc54f467ebb3bd4a66b6e5056cf6.jpeg"
+  },
+  {
+    "id": 7,
+    "name": "Grilled Cheese Sandwich",
+    "price": 4.99,
+    "imgSrc": "https://b.zmtcdn.com/data/pictures/9/18811949/3dfaf8c7f08175968bca1945b035a1e1_o2_featured_v2.jpeg"
+  },
+  {
+    "id": 8,
+    "name": "Steak",
+    "price": 15.99,
+    "imgSrc": "https://b.zmtcdn.com/data/dish_photos/18f/55746c1816b164f5a8ef0951fb76f18f.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Caesar Salad",
+    "price": 6.99,
+    "imgSrc": "https://b.zmtcdn.com/data/dish_photos/0ff/e4d872ebe81f715a7f4d3d94d03eb0ff.jpeg?output-format=webp"
+  },
+  {
+    "id": 10,
+    "name": "Fish and Chips",
+    "price": 8.49,
+    "imgSrc": "https://b.zmtcdn.com/data/dish_photos/145/8b86701db6cf7ff59621f102983d6145.jpeg"
+  },
+  {
+    "id": 11,
+    "name": "Ramen",
+    "price": 9.49,
+    "imgSrc": "https://b.zmtcdn.com/data/dish_photos/903/318e7bdec3c71e7bab86c05151744903.jpeg?output-format=webp"
+  },
+  {
+    "id": 12,
+    "name": "Burrito",
+    "price": 7.49,
+    "imgSrc": "https://b.zmtcdn.com/data/dish_photos/029/a52a434656d2104c1380d70ddecda029.jpeg?output-format=webp"
+  },
+  {
+    "id": 13,
+    "name": "Pho",
+    "price": 8.99,
+    "imgSrc": "https://b.zmtcdn.com/data/pictures/9/20324919/6aa1da320e23bdb3fd17046d18734b58_o2_featured_v2.jpg?output-format=webp"
+  },
+  {
+    "id": 14,
+    "name": "Pad Thai",
+    "price": 9.99,
+    "imgSrc": "https://b.zmtcdn.com/data/dish_photos/908/f153c954b8db68e0167ff0e9e36fe908.jpg"
+  },
+  {
+    "id": 15,
+    "name": "Gyro",
+    "price": 6.49,
+    "imgSrc": "https://b.zmtcdn.com/data/dish_photos/3e7/6ffd6f7d28e1008d8b5c13c1f904d3e7.jpeg?output-format=webp"
+  },
+  {
+    "id": 16,
+    "name": "Ice Cream",
+    "price": 3.99,
+    "imgSrc": "https://b.zmtcdn.com/data/dish_photos/7aa/1ebcac6c685699d05475395eb8c1b7aa.jpg"
+  },
+  {
+    "id": 17,
+    "name": "Smoothie",
+    "price": 4.99,
+    "imgSrc": "https://b.zmtcdn.com/data/dish_photos/1ec/ac5d0d49ca047e2103e8a519bc4961ec.jpg?output-format=webp"
+  },
+  {
+    "id": "18",
+    "name": "Apple Pie",
+    "price": 4.49,
+    "imgSrc": "https://b.zmtcdn.com/data/dish_photos/e5c/c8f368ebe510114400ad735def7cce5c.jpeg?output-format=webp"
+  },
+  {
+    "id": 19,
+    "name": "Chocolate Cake",
+    "price": 5.49,
+    "imgSrc": "https://b.zmtcdn.com/data/dish_photos/fdb/14698f38430947bd0f57ad652ffe8fdb.jpg"
+  },
+  {
+    "id": 20,
+    "name": "Pancakes",
+    "price": 4.99,
+    "imgSrc": "https://b.zmtcdn.com/data/dish_photos/024/efffb46dedb2e191290d3bfe352af024.jpeg?output-format=webp"
+  },
+  {
+    "id": 21,
+    "name": "Cupcake",
+    "price": 2.99,
+    "imgSrc": "https://b.zmtcdn.com/data/dish_photos/dfc/071eef1410eb1b9063dc9dbf25063dfc.jpeg"
+  },
+  {
+    "id": 22,
+    "name": "Crepes",
+    "price": 5.99,
+    "imgSrc": "https://b.zmtcdn.com/data/dish_photos/2b1/9fc1773f20383e97e7ad6de9c0bf22b1.jpg?output-format=webp"
+  },
+  {
+    "id": 23,
+    "name": "Club Sandwich",
+    "price": 6.99,
+    "imgSrc": "https://b.zmtcdn.com/data/dish_photos/692/bb1eb83e65ac559fe447cd1d86a24692.jpg?output-format=webp"
+  },
+  {
+    "id": 24,
+    "name": "Falafel",
+    "price": 5.49,
+    "imgSrc": "https://b.zmtcdn.com/data/dish_photos/a66/660ae199256911f27d40ca7541175a66.jpeg?output-format=webp"
+  },
+  {
+    "id": 25,
+    "name": "Curry",
+    "price": 9.49,
+    "imgSrc": "https://b.zmtcdn.com/data/dish_photos/9df/7980beb02887a02eddf6c7be5ae3f9df.jpeg?output-format=webp"
+  }
+]
